@@ -1,0 +1,54 @@
+\section{Transceivers}
+
+\begin{frame}{Transceivers}
+	For connecting an optical fiber to an electronic device, you need a transceiver module.
+
+  \includegraphics[width=0.9\textwidth]{img/transceiver.jpg}\\
+	{\tiny Photo by Lightsaber Collection @ Unsplash}
+\end{frame}
+
+\begin{frame}{Transceivers: Types}
+	1 Gbps: SFP (2001)
+
+	10 Gbps: SFP+ (2006)
+
+	25 Gbps: SFP28 (2014)
+
+	40 Gbps: QSFP+ (2012)
+
+	100 Gbps: QSFP28 (2014)
+
+	\vspace{1em}
+
+	At home, you will usually deal with SFP+. In the coming years, SFP28
+	may gain traction, but properly supporting 25 Gbps is not trivial.
+\end{frame}
+
+\begin{frame}{Transceivers: Duplex vs BiDi}
+	You can get them with LC duplex and LC simplex BiDi (bidirectional).
+
+	BiDi is slightly more expensive, but I recommend it to reduce the cabling and
+	splicing hassle.
+\end{frame}
+
+\begin{frame}{Transceivers: Compatibility of both sides}
+	Both sides of a fiber must use the same wavelength.
+
+	Fibers of duplex transceivers must be "crossed over" (RX/TX).
+
+	BiDi modules use different wavelengths per direction. Both modules must be
+	compatible.
+\end{frame}
+
+\begin{frame}{Transceivers: Coding}
+	Transceiver modules are not universally compatible, they contain manufacturer
+	coding. This means that a Cisco switch may only be compatible with a Cisco
+	transceiver.
+
+	For generic modules (like the ones by fs.com or Flexoptix) you can pick the
+	manufacturer coding when ordering.
+
+	Flexoptix also offers a device that can be used for reprogramming their
+	transceiver modules.
+\end{frame}
+

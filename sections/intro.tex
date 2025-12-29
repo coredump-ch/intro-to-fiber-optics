@@ -1,0 +1,213 @@
+\section{Intro}
+
+\begin{frame}{What is an Optical Fiber?}
+  An optical fiber is a flexible glass or plastic fiber that transmits light from
+	one end to the other thanks to reflection.
+
+  \includegraphics[width=0.65\textwidth]{img/demo1.jpg}\\
+	{\tiny Photo CC-BY-SA 3.0 AZToshkov @ Wikimedia Commons}
+\end{frame}
+
+\begin{frame}{Structure of Optical Fiber}
+	\vspace{1cm}
+
+	\begin{columns}[T]
+
+  \begin{column}[T]{0.5\textwidth}
+    \includegraphics[width=\textwidth]{img/fiber-structure.png}\\
+    	{\tiny Illustration CC-BY 3.0 Bob Mellish / Benchill @ Wikimedia Commons}
+	\end{column}
+
+  \begin{column}[T]{0.5\textwidth}
+		1: Core (9 µm SM or 50/62.5 µm MM)
+
+		2: Cladding (glass, 125 µm)
+
+		3: Coating (colored, typ. 250 µm)
+
+		4: Buffer or Jacket (typ. 900 µm)
+	\end{column}
+
+	\end{columns}
+\end{frame}
+
+\begin{frame}{Propagation: Shorter Wavelength}
+  Shorter wavelength...
+
+  \includegraphics[width=0.65\textwidth]{img/demo2.jpg}\\
+	{\tiny Photo CC-BY-SA 3.0 AZToshkov @ Wikimedia Commons}
+\end{frame}
+
+\begin{frame}{Propagation: Longer Wavelength}
+  ...and longer.
+
+  \includegraphics[width=0.65\textwidth]{img/demo3.jpg}\\
+	{\tiny Photo CC-BY-SA 3.0 AZToshkov @ Wikimedia Commons}
+\end{frame}
+
+\begin{frame}{Single- vs Multi-Mode}
+	\begin{columns}[T]
+
+  \begin{column}[T]{0.48\textwidth}
+		\textbf{Single-Mode}
+		\begin{itemize}
+		  \item Small core (9 µm)
+		  \item Single mode (light propagation path)
+		  \item 1310nm and 1550nm wavelength
+			\item Lower attenuation
+		\end{itemize}
+	\end{column}
+
+  \begin{column}[T]{0.55\textwidth}
+		\textbf{Multi-Mode}
+		\begin{itemize}
+		  \item Large core (50 or 62.5 µm)
+		  \item Multiple modes (light propagation paths)
+		  \item 850nm and 1300nm wavelength
+			\item Higher attenuation
+		\end{itemize}
+	\end{column}
+
+	\end{columns}
+
+	\vspace{1em}
+	{\centering
+    \includegraphics[width=0.75\textwidth]{img/optical-fiber-types.png}\\
+	  {\tiny Illustration CC-BY-SA 3.0 Mrzeon @ Wikimedia Commons}
+	}
+\end{frame}
+
+\begin{frame}{Single- vs Multi-Mode: Personal Recommendation}
+	For use in the home lab, don't bother with multi-mode (MM), \textbf{just use
+	single-mode} (SM). It's future-proof, supports higher bandwidth and has
+	simpler standards.
+
+	Used to be much more expensive than MM, but that's not the case anymore.
+\end{frame}
+
+\begin{frame}{Fiber Categories}
+
+	\textbf{Multi-Mode: OM1--OM5}
+
+	Multi-Mode fiber categories are OM1-OM5. Higher standards are newer and offer
+	longer distances, more bandwidth, higher transmission speeds.
+
+	{\scriptsize \url{https://www.fs.com/blog/multimode-fiber-types-om1-vs-om2-vs-om3-vs-om4-vs-om5-1090.html}}
+
+	\textbf{Single-Mode: OS1--OS2}
+
+	Single-mode fiber categories are OS1 and OS2. OS2 offers lower attenuation
+	and thus higher distances (200 km vs 10 km). OS1 and OS2 cannot be directly
+	connected.
+
+	{\scriptsize \url{https://www.fs.com/blog/comparison-between-os1-and-os2-smf-cables-2695.html}}
+\end{frame}
+
+\begin{frame}{Cables}
+	A fiber optics cable bundles multiple fibers in a single cable. Typical fiber
+	count: 2/4/6/8/12 (patch and drop cables), 12/24/48/72/96 (building and
+	backbone cables).
+
+	Fibers are grouped into 12-fiber buffer tubes or ribbons. Fibers are grouped
+	into 12-fiber buffer tubes or ribbons. Thus: Larger cables are always a
+	multiple of 12.
+
+  \includegraphics[width=0.65\textwidth]{img/cable.jpg}\\
+	{\tiny Photo CC-BY-SA 3.0 Srleffler @ Wikimedia Commons}
+\end{frame}
+
+\begin{frame}{Bend Sensitivity}
+	Fibers may not be bent sharply, or they will break.
+
+	However, nowadays there are bend-insensitive fibers on the market that allow
+	maximum bend radiuses of <1cm. This simplifies handling a lot.
+\end{frame}
+
+\begin{frame}{Connectors: Types}
+	There are lots of different connectors. Relevant for home use is the LC
+	connector (Lucent Connector), which is a SFF (small form factor) connector
+	with a 1.25 mm ferrule.
+
+  \includegraphics[width=0.95\textwidth]{img/connectors.png}\\
+	{\tiny Illustration © fs.com}
+
+	{\scriptsize \url{https://www.fs.com/uk/blog/how-many-fiber-connector-types-do-you-know-1367.html}}
+\end{frame}
+
+\begin{frame}{LC Connectors: Simplex vs Duplex}
+	LC connectors exist in simplex and duplex variants.
+
+  \includegraphics[width=0.95\textwidth]{img/simplex-vs-duplex.png}\\
+	{\tiny Illustration © fs.com}
+\end{frame}
+
+\begin{frame}{LC Duplex: Photo}
+	A LC duplex connector in a transceiver in a SFP+ socket.
+
+  \includegraphics[width=0.8\textwidth]{img/lc-duplex.jpg}\\
+	{\tiny Photo CC-BY-SA 3.0 Christophe.Finot @ Wikimedia Commons}
+\end{frame}
+
+\begin{frame}{Polishing: PC, APC, UPC}
+	The end of a fiber is polished in a certain shape and angle for improved
+	contact and reduced return loss.
+
+	\vspace{1em}
+
+	PC vs APC vs UPC:
+
+  \includegraphics[width=0.3\textwidth]{img/polish-pc.jpeg} \includegraphics[width=0.3\textwidth]{img/polish-upc.jpeg} \includegraphics[width=0.3\textwidth]{img/polish-apc.jpeg} \\
+  {\tiny Illustrations © fs.com}
+
+	\vspace{1em}
+
+	For FTTH, APC (green LC connector) is typically used. For inside the home or
+	office, often UPC (blue LC connector) is used.
+\end{frame}
+
+\begin{frame}{Colors}
+	\begin{columns}[T]
+
+  \begin{column}[T]{0.5\textwidth}
+	Colors are not random.
+
+	Patch cable jacket:
+
+	\begin{itemize}
+		\item Yellow -- Single-Mode (OS1, OS2)
+		\item Orange -- Multi-Mode (OM1, OM2)
+		\item Aqua -- Multi-Mode (OM3, OM4)
+		\item Violet -- Multi-Mode (OM4)
+		\item Lime Green -- Multi-Mode (OM5)
+	\end{itemize}
+
+	Connectors:
+
+	\begin{itemize}
+    \item Blue -- UPC polishing
+	  \item Green -- APC polishing
+	  \item Black -- PC polishing
+	\end{itemize}
+	\end{column}
+
+  \begin{column}[T]{0.5\textwidth}
+  \includegraphics[width=0.95\textwidth]{img/lc-apc-to-lc-upc.png}\\
+	{\footnotesize SM Simplex LC/APC to LC/UPC}
+
+	{\tiny Illustration © fs.com}
+	\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}{Cleaning}
+	It is essential that surfaces of fibers are clean. Contamination leads to
+	poor performance.
+
+	For cleaning, there are various tools for both dry and wet cleaning.
+
+	For inspection, there are optical and digital microscopes.
+
+	For home use: Test, clean, test, repeat until good.
+
+	{\scriptsize \url{https://www.fs.com/blog/how-much-do-you-know-about-fiber-connector-cleaning-7452.html}}
+\end{frame}
