@@ -24,12 +24,12 @@ First, install Fira Sans and Fira Mono fonts on your system:
 
 Then build the slides:
 
-    git clone https://github.com/coredump-ch/intro-to-rust
-    cd intro-to-rust
     make
 
 ## License
 
-Intro To Rust © by Danilo Bargen
+Intro to Fiber Optics © by Danilo Bargen
 
-License TBD.
+Images licensed under the license as declared in the presentation.
+
+Presentation contents are licensed as CC-BY-SA 4.0.
